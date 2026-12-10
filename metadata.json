@@ -1,0 +1,6 @@
+{
+  "name": "Storywick: Bedtime Tales",
+  "description": "A calm, offline-friendly library of illustrated bedtime stories with gentle client-side personalization and night-mode reading for parents and children ages 2 to 9.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
